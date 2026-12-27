@@ -1,0 +1,1 @@
+SELECT country_id, COUNT(*) AS counts FROM city GROUP BY country_id ORDER BY counts DESC;
